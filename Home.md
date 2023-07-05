@@ -1,9 +1,9 @@
 **■ポートフォリオ概要<br>**
 Quora( [https://jp.quora.com/ ](https://jp.quora.com/))風の質問共有ソーシャルネットワーキングサービス。
 
-**サービスURL：**[3.25.143.116:8080](3.25.143.116:8080)
-<br>テストID:test00@gmail.com<br>
-PASSWORD:1234<br>
+**サービスURL：** [http://3.25.143.116:8080](http://3.25.143.116:8080)
+<br>テストID：test00@gmail.com<br>
+PASSWORD：1234<br>
 <br>**コード：**　[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
 
 **技術仕様：**<br>
