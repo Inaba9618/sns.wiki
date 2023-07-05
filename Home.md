@@ -5,7 +5,7 @@
 <br>**サービス概要：**
 Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問を共有しあうソーシャルネットワーキングサービス。
 <br>**サービスURL：** [http://3.25.143.116:8080](http://3.25.143.116:8080) 
-<br> テストID：test00@gmail.com　
+<br> ID：test00@gmail.com　※確認用
 <br> PASSWORD：1234<br>
 <br>**技術仕様：**<br>
 ・言語：Python <br>
