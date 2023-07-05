@@ -2,11 +2,11 @@
 
 **サービス名：**
 バブルチャット
-<br><br>**サービス概要：**
+<br>**サービス概要：**
 Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問を共有しあうソーシャルネットワーキングサービス。
-<br><br>**サービスURL：** [http://3.25.143.116:8080](http://3.25.143.116:8080)
-<br><br>テストID：test00@gmail.com<br>
-PASSWORD：1234<br><br>
+<br>**サービスURL：** [http://3.25.143.116:8080](http://3.25.143.116:8080)
+<br>テストID：test00@gmail.com<br>
+PASSWORD：1234<br>
 **コード：**[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
 <br><br>**技術仕様：**<br>
 ・言語：Python <br>
