@@ -20,6 +20,12 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問�
 ・質問投稿機能<br>
 ・投稿への返信機能<br>
 ・マイページ機能<br>
+<br>**実装予定の機能：**<br>
+・フォロー機能<br>
+・投稿のタグ追加によるグルーピング機能<br>
+・投稿への画像追加機能<br>
+・Webサーバーの変更（nginx）<br>
+・Docker/Docker Composeの利用
 
 
 
