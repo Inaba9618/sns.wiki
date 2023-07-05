@@ -13,7 +13,7 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問�
 ・OS：Linux<br>
 ・DB：SQLite<br>
 ・クラウド：AWS <br>
-・その他ツール：Git、GitHub<br>
+・その他ツール：Git、GitHub
 <br>・コード：[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
 <br>**機能：**<br>
 ・ログイン機能<br>
