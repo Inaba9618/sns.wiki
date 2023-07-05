@@ -4,7 +4,7 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))風の質問共有ソー�
 **サービスURL：** [http://3.25.143.116:8080](http://3.25.143.116:8080)
 <br>テストID：test00@gmail.com<br>
 PASSWORD：1234<br>
-<br>**コード：**　[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
+<br>**コード：**[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
 
 **技術仕様：**<br>
 【言語】Python <br>
