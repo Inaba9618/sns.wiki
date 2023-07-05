@@ -15,7 +15,7 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問�
 ・クラウド：AWS <br>
 ・その他ツール：Git、GitHub
 **コード：**[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
-<br><br>**機能：**<br>
+<br>**機能：**<br>
 ・ログイン機能<br>
 ・質問投稿機能<br>
 ・返信機能<br>
