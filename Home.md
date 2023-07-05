@@ -3,7 +3,7 @@
 **サービス名：**
 バブルチャット
 <br>**サービス概要：**
-Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問を共有しあうソーシャルネットワーキングサービス。
+Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問から議論が生まれるソーシャルネットワーキングサービス。
 <br>**サービスURL：** [http://3.25.143.116:8080](http://3.25.143.116:8080) 
 <br> ID：test00@gmail.com　※確認用
 <br> PASSWORD：1234<br>
@@ -23,6 +23,8 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問�
 <br>**実装予定の機能：**<br>
 ・フォロー機能<br>
 ・投稿タグの追加によるグルーピング機能<br>
+・投稿と返信へのいいね機能<br>
+
 ・投稿への画像追加機能<br>
 ・Webサーバーの変更（nginx）<br>
 ・Docker/Docker Composeの利用
