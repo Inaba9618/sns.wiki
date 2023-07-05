@@ -1,5 +1,5 @@
 **■ポートフォリオ概要<br>**
-Quora( [https://jp.quora.com/ ](https://jp.quora.com/))風の質問共有ソーシャルネットワーキングサービス。
+Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問を共有しあうソーシャルネットワーキングサービス。
 
 **サービスURL：** [http://3.25.143.116:8080](http://3.25.143.116:8080)
 <br>テストID：test00@gmail.com<br>
