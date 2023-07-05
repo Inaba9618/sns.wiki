@@ -18,7 +18,7 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問�
 <br>**機能：**<br>
 ・ログイン機能<br>
 ・質問投稿機能<br>
-・返信機能<br>
+・投稿への返信機能<br>
 ・マイページ機能<br>
 
 
