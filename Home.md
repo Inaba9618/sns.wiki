@@ -2,11 +2,11 @@
 Quora( [https://jp.quora.com/ ](https://jp.quora.com/))風の質問共有ソーシャルネットワーキングサービス。
 
 **サービスURL：**
-テストID:test00@gmail.com<br>
+<br>テストID:test00@gmail.com<br>
 PASSWORD:1234<br>
 <br>**コード：**　[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
 
-**技術仕様**<br>
+**技術仕様：**<br>
 【言語】Python <br>
 【フレームワーク】Flask,Jinja2<br>
 【OS】Linux<br>
@@ -14,7 +14,7 @@ PASSWORD:1234<br>
 【クラウド】AWS <br>
 【その他ツール】Git、GitHub
 
-**機能**<br>
+**機能：**<br>
 ・ログイン機能<br>
 ・質問投稿機能<br>
 ・返信機能<br>
