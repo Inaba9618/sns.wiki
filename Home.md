@@ -24,7 +24,6 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問�
 ・フォロー機能<br>
 ・投稿タグの追加によるグルーピング機能<br>
 ・投稿と返信へのいいね機能<br>
-
 ・投稿への画像追加機能<br>
 ・Webサーバーの変更（nginx）<br>
 ・Docker/Docker Composeの利用
