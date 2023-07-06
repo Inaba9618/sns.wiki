@@ -12,7 +12,7 @@ Quora( [https://jp.quora.com/ ](https://jp.quora.com/))を参考にした質問�
 ・フレームワーク：Flask,Jinja2<br>
 ・OS：Linux<br>
 ・DB：SQLite<br>
-・クラウド：AWS <br>
+・サーバー：AWS <br>
 ・その他ツール：Git、GitHub
 <br>・コード：[https://github.com/Inaba9618/sns](https://github.com/Inaba9618/sns)
 <br>**機能：**<br>
